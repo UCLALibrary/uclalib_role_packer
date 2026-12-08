@@ -15,4 +15,4 @@
     - { role: uclalib_role_firewalld }
     - { role: uclalib_role_postfix }
     - { role: uclalib_role_zabbix }
-    - { role: uclalib_role_fireeye }
+    - { role: uclalib_role_crowdstrike }
